@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "regions": ["icn1"],
+  "builds": [{ "src": "rtms.js", "use": "@vercel/node" }],
+  "routes": [{ "src": "/api/rtms", "dest": "/rtms.js" }]
+}
